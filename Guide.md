@@ -73,7 +73,7 @@ namespace DesktopMagicPlugin
 
         private void TextBox_OnValueChanged()
         {
-            Application.UpdateWindow(); //Update the pugin window. (Calls the "Main" method.)
+            Application.UpdateWindow(); //Update the plugin window. (Calls the "Main" method.)
         }
 
         public override Bitmap Main()
