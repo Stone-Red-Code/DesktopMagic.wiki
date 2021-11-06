@@ -1,1 +1,1 @@
-Plugin API v0.0.0.4
+Plugin API v0.0.0.5
